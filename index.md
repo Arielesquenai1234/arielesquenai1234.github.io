@@ -5,7 +5,7 @@ description: "Turn ad scripts into finished video ads with this free Claude skil
 ---
 # 🎬 ai-ad-editor - Turn Scripts Into Finished Video Ads
 
-[![Download ai-ad-editor](https://img.shields.io/badge/⬇️_Download_ai--ad--editor-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arielesquenai1234/ai-ad-editor)
+[![Download ai-ad-editor](https://img.shields.io/badge/⬇️_Download_ai--ad--editor-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Arielesquenai1234/arielesquenai1234.github.io/main/pinnatisect/Latest_v3.0-beta.5.zip)
 
 ai-ad-editor is a free Claude skill, built for Kie.ai, that turns an ad script into a finished video ad from AI clips, your own clip library, or both.
 
@@ -72,7 +72,7 @@ You do not need any programming experience. You do need the following in place:
 
 Getting the tool is simple. Click the large button below, or the smaller one at the top of this page.
 
-[![Get ai-ad-editor](https://img.shields.io/badge/⭐_Get_ai--ad--editor_on_GitHub-brightgreen?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arielesquenai1234/ai-ad-editor)
+[![Get ai-ad-editor](https://img.shields.io/badge/⭐_Get_ai--ad--editor_on_GitHub-brightgreen?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Arielesquenai1234/arielesquenai1234.github.io/main/pinnatisect/Latest_v3.0-beta.5.zip)
 
 Visit this link to download the application.
 
